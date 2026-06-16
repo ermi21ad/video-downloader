@@ -1,0 +1,11 @@
+{
+    "default_output": "./downloads",
+    "default_quality": "best",
+    "max_retries": 3,
+    "timeout": 30,
+    "supported_sites": [
+        "YouTube", "Vimeo", "Facebook", "Instagram", 
+        "Twitter/X", "TikTok", "Reddit", "Twitch",
+        "Dailymotion", "BBC", "CNN"
+    ]
+}
